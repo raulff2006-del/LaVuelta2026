@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Planimetría de la Etapa</name>
+  <description>Recorrido y puntos clave generados desde XML</description>
+
+  <!-- Estilos de color para los iconos (Formato KML: aabbggrr) -->
+  <Style id="rojo">
+    <IconStyle>
+      <color>ff0000ff</color>
+      <scale>1.2</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
+    </IconStyle>
+  </Style>
+  <Style id="verde">
+    <IconStyle>
+      <color>ff00ff00</color>
+      <scale>1.1</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
+    </IconStyle>
+  </Style>
+  <Style id="azul">
+    <IconStyle>
+      <color>ffff0000</color>
+      <scale>1.1</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
+    </IconStyle>
+  </Style>
+  <Style id="amarillo">
+    <IconStyle>
+      <color>ff00ffff</color>
+      <scale>0.9</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
+    </IconStyle>
+  </Style>
+  <Style id="lineaRuta">
+    <LineStyle>
+      <color>ff0000ff</color>
+      <width>4</width>
+    </LineStyle>
+  </Style>
+  <Placemark>
+    <name>Salida: Carrefour Granada</name>
+    <styleUrl>#rojo</styleUrl>
+    <Point>
+      <coordinates>-3.605111,37.152306,665</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Punto intermedio</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.604000,37.153000,665</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Armilla</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.626000,37.140000,660</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>La Zubia</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.585000,37.120000,750</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Gójar</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.607000,37.103000,746</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Otura</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.632000,37.089000,793</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Cúllar Vega</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.670000,37.154000,644</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Santa Fe</name>
+    <styleUrl>#amarillo</styleUrl>
+    <Point>
+      <coordinates>-3.718000,37.188000,585</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Sprint intermedio Granada</name>
+    <styleUrl>#azul</styleUrl>
+    <Point>
+      <coordinates>-3.595000,37.166000,676</coordinates>
+    </Point>
+  </Placemark>
+ 
+  <Placemark>
+    <name>Meta: Granada</name>
+    <styleUrl>#rojo</styleUrl>
+    <Point>
+      <coordinates>-3.596111,37.167722,675</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Trazado de la Etapa</name>
+    <styleUrl>#lineaRuta</styleUrl>
+    <LineString>
+      <extrude>1</extrude>
+      <tessellate>1</tessellate>
+      <coordinates>
+        -3.605111,37.152306,665
+        -3.604000,37.153000,665
+        -3.626000,37.140000,660
+        -3.585000,37.120000,750
+        -3.607000,37.103000,746
+        -3.632000,37.089000,793
+        -3.670000,37.154000,644
+        -3.718000,37.188000,585
+        -3.595000,37.166000,676
+        -3.596111,37.167722,675
+      </coordinates>
+    </LineString>
+  </Placemark>
+</Document>
+</kml>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 800 400" width="640">
+  <rect x="0" y="0" width="800" height="400" fill="#f8f9fa" stroke-width="1.25" stroke="#cccccc" />
+  <text x="50" y="30" font_family="sans-serif" font_size="16" style="font-weight: bold;">Altimetría: Carrefour Granada - Granada</text>
+  <line x1="50" y1="350" x2="750" y2="350" stroke="#333333" stroke-width="2" />
+  <line x1="50" y1="50" x2="50" y2="350" stroke="#333333" stroke-width="2" />
+  <polyline points="50.00,234.62 74.47,241.83 294.66,112.02 385.73,117.79 468.64,50.00 661.65,264.90 750.00,350.00" stroke="#e63946" stroke-width="3" fill="none" />
+  <circle cx="50.0" cy="234.6153846153846" r="4" fill="#1d3557" />
+  <circle cx="74.46601941747574" cy="241.8269230769231" r="4" fill="#1d3557" />
+  <text x="64.46601941747574" y="231.8269230769231" font-family="sans-serif" font-size="10" style="fill: #1d3557;">Armilla</text>
+  <circle cx="294.6601941747573" cy="112.01923076923077" r="4" fill="#1d3557" />
+  <text x="284.6601941747573" y="102.01923076923077" font-family="sans-serif" font-size="10" style="fill: #1d3557;">La Zubia</text>
+  <circle cx="385.7281553398058" cy="117.78846153846152" r="4" fill="#1d3557" />
+  <text x="375.7281553398058" y="107.78846153846152" font-family="sans-serif" font-size="10" style="fill: #1d3557;">Gójar</text>
+  <circle cx="468.6407766990291" cy="50.0" r="4" fill="#1d3557" />
+  <text x="458.6407766990291" y="40.0" font-family="sans-serif" font-size="10" style="fill: #1d3557;">Otura</text>
+  <circle cx="661.6504854368932" cy="264.9038461538462" r="4" fill="#1d3557" />
+  <text x="651.6504854368932" y="254.9038461538462" font-family="sans-serif" font-size="10" style="fill: #1d3557;">Cúllar Vega</text>
+  <circle cx="750.0" cy="350.0" r="4" fill="#1d3557" />
+  <text x="740.0" y="340.0" font-family="sans-serif" font-size="10" style="fill: #1d3557;">Santa Fe</text>
+</svg>

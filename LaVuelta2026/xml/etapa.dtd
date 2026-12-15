@@ -1,0 +1,94 @@
+<!ELEMENT etapa (
+    nombre,
+    numero,
+    longitud,
+    fecha,
+    ganador,
+    desnivel,
+    salida,
+    meta,
+    tipo,
+    referencias,
+    galeriaFotografias,
+    galeriaVideos,
+    galeriaSonidos,
+    hitos,
+    clasificacionEtapa,
+    clasificacionGeneral,
+    clasificacionEquipos
+)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT ganador (corredorG, tiempo, velocidad)>
+<!ELEMENT corredorG (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT velocidad (#PCDATA)>
+<!ATTLIST velocidad unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+
+<!ELEMENT salida (lugar, coordenadas)>
+<!ELEMENT meta (lugar, coordenadas)>
+
+<!ELEMENT lugar (#PCDATA)>
+
+<!ELEMENT coordenadas (longitud, latitud, altitud)>
+
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia, referencia, referencia)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT galeriaFotografias (fotografia, fotografia, fotografia)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT galeriaVideos (video, video)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT galeriaSonidos (sonido, sonido)>
+<!ELEMENT sonido (#PCDATA)>
+
+<!ELEMENT hitos (puertosMontana, sprints, puntosAnonimos)>
+
+<!ELEMENT puertosMontana (puerto*)>
+<!ELEMENT puerto (nombre, coordenadas, distancia)>
+<!ATTLIST puerto type CDATA #REQUIRED>
+
+<!ELEMENT sprints (sprint*)>
+
+<!ELEMENT sprint (nombre, coordenadas, distancia)>
+<!ATTLIST sprint  tipo CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (punto+)>
+
+<!ELEMENT punto (coordenadas, distancia)>
+<!ATTLIST punto nombre CDATA #IMPLIED>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT clasificacionEtapa (corredor, corredor, corredor)>
+<!ELEMENT corredor (nombre, equipoC, tiempo, diferencia)>
+<!ELEMENT equipoC (#PCDATA)>
+<!ATTLIST corredor posicion CDATA #REQUIRED>
+
+<!ELEMENT clasificacionGeneral (corredor, corredor, corredor)>
+
+<!ELEMENT clasificacionEquipos (equipo, equipo, equipo)>
+
+<!ELEMENT equipo (nombre, tiempo, diferencia)>
+<!ATTLIST equipo posicion CDATA #REQUIRED>
+
+<!ELEMENT diferencia (#PCDATA)>

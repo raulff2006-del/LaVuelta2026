@@ -1,0 +1,167 @@
+
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+    <meta name="author" content="Raúl Fernández" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="multimedia/favicon.ico"/>
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html" title="Página de inicio">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false"> ☰</button>
+
+        <nav>
+            <a href="index.html" title="Página de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información sobre los equipos">Equipo</a>
+            <a href="etapa.html" title="Información sobre las etapas">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la vuelta ciclista">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la vuelta ciclista">Juegos</a>
+            <a href="ayuda.html" title="Página de ayuda">Ayuda</a>
+        </nav>
+    </header>
+    <!--Herramientas-->
+    <div>
+        <search aria-label="herramientas">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa"></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..."/>
+        </search>
+        <a href="php/admin.php" title="Acceder a la administración"><img src="multimedia/admin.png"alt="icono admin"/>Admin</a>
+    </div>
+    
+    <nav aria-label="migas">
+    <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li aria-hidden="true">&gt;&gt;</li>
+        <li>Ciclista</li>
+    </ol>
+    </nav>
+
+    <main>
+        <h2>Jack Haig</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Nombre completo: Jack Haig</li>
+                <li>Fecha de nacimiento: 6 de septiembre de 1993</li>
+                <li>País de nacimiento: Australia</li>
+                <li>Equipo: NETCOMPANY INEOS CYCLING TEAM</li>
+                <li>Dorsal: 62</li>
+            </ul>
+
+            <picture>
+                <source srcset="multimedia/jack_haig_movil.png"
+                    media="(max-width: 768px)" width="150" height="228"/>
+                <source srcset="multimedia/jack_haig_tablet.png"
+                    media="(max-width: 1024px)" width="225" height="341"/>
+                <img src="multimedia/jack_haig.png"
+                    width="300" height="455"
+                    alt="Fotografía del ciclista Jack Haig"/>
+            </picture>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>
+                <a href="https://www.lavuelta.es/es/equipo/NCI/netcompany-ineos-cycling-team"
+                    title="Jack Haig Team">NETCOMPANY INEOS CYCLING TEAM</a>
+            </p>
+
+            <h3>Vídeo del ciclista</h3>
+            <video controls poster="multimedia/Poster.png">
+                <source src="multimedia/Equipo_presentacion.webm" type="video/webm"/>
+                <source src="multimedia/Equipo_presentacion.mp4" type="video/mp4"/>
+            </video>
+
+            <audio controls>
+                <source src="multimedia/Audio_historia.wav" type="audio/wav"/>
+                <source src="multimedia/Audio_historia.mp3" type="audio/mp3"/>
+            </audio>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>INEOS Grenadiers</li>
+                <li>Bahrain - Victorious</li>
+                <li>Mitchelton-Scott</li>
+                <li>ORICA-Scott</li>
+                <li>Orica GreenEDGE</li>
+                <li>Jayco-AIS World Tour Academy</li>
+                <li>Avanti Racing Team</li>
+                <li>Huon Salmon Genesys Wealth Advisers p/b Praties</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados del ciclista en competiciones de 2026</caption>
+                <thead>
+                    <tr>
+                        <th id="competicion" scope="col">Competición</th>
+                        <th id="resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td headers="competicion">Clàssica Comunitat Valenciana - Gran Premi València</td>
+                        <td headers="resultado">9.º</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Itzulia Basque Country</td>
+                        <td headers="resultado">15.º en la 5.ª etapa</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Tour des Alpes-Maritimes</td>
+                        <td headers="resultado">16.º</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Volta Comunitat Valenciana</td>
+                        <td headers="resultado">16.º</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Classic Var</td>
+                        <td headers="resultado">16.º</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Paris-Nice</td>
+                        <td headers="resultado">18.º en la 8.ª etapa</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Tour de Romandie</td>
+                        <td headers="resultado">18.º</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Tour de Pologne</td>
+                        <td headers="resultado">20.º en la 2.ª etapa</td>
+                    </tr>
+                    <tr>
+                        <td headers="competicion">Tour de France</td>
+                        <td headers="resultado">24.º en la 6.ª etapa</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Raúl Fernández Fernández</p>
+        <address>
+            <a href="mailto:UO307145@uniovi.es">UO307145@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+
+    <nombre>Carrefour Granada - Granada</nombre>
+
+    <numero>21</numero>
+
+    <longitud unidad="km">112</longitud>
+
+    <fecha>2026-09-13</fecha>
+
+    <ganador>
+        <corredorG>Tobias Johannessen</corredorG>
+        <tiempo>02:54:08</tiempo>
+        <velocidad unidad="km/h">38.59</velocidad>
+    </ganador>
+
+    <desnivel unidad="m">1217</desnivel>
+
+    <salida>
+        <lugar>Carrefour Granada</lugar>
+        <coordenadas>
+            <longitud unidad="grados">-3.605111</longitud>
+            <latitud unidad="grados">37.152306</latitud>
+            <altitud unidad="m">665</altitud>
+        </coordenadas>
+    </salida>
+
+    <meta>
+        <lugar>Granada</lugar>
+        <coordenadas>
+            <longitud unidad="grados">-3.596111</longitud>
+            <latitud unidad="grados">37.167722</latitud>
+            <altitud unidad="m">675</altitud>
+        </coordenadas>
+    </meta>
+
+    <tipo>llana</tipo>
+
+    <referencias>
+        <referencia>libro-de-ruta-interactivo-IV26.pdf</referencia>
+        <referencia>https://www.lavuelta.es/es/</referencia>
+        <referencia>https://www.marca.com/ciclismo/vuelta-espana/etapas.html</referencia>
+    </referencias>
+    <galeriaFotografias>
+        <fotografia>multimedia/salida.jpg</fotografia>
+        <fotografia>multimedia/intermedio.jpg</fotografia>
+        <fotografia>multimedia/llegada.jpg</fotografia>
+    </galeriaFotografias>
+
+    <galeriaVideos>
+        <video>multimedia/Video1.mp4</video>
+        <video>multimedia/Video2.mp4</video>
+    </galeriaVideos>
+
+    <galeriaSonidos>
+        <sonido>multimedia/podcast1.mp3</sonido>
+        <sonido>multimedia/podcast2.mp3</sonido>
+    </galeriaSonidos>
+    
+    <hitos>
+
+        <puertosMontana>
+            <puerto type="categoría especial">
+                <nombre>para ejemplo</nombre>
+                <coordenadas>
+                    <longitud unidad="grados">22 </longitud>
+                    <latitud unidad="grados">22</latitud>
+                    <altitud unidad="m">22</altitud>
+                </coordenadas>
+                <distancia unidad="km">22</distancia>
+            </puerto>
+        </puertosMontana>
+
+        <sprints>
+            <sprint tipo="Sprint intermedio">
+                <nombre>Sprint intermedio Granada</nombre>
+                <coordenadas>
+                    <longitud unidad="grados">-3.595000</longitud>
+                    <latitud unidad="grados">37.166000</latitud>
+                    <altitud unidad="m">676</altitud>
+                </coordenadas>
+                <distancia unidad="km">92.4</distancia>
+            </sprint>
+        </sprints>
+
+        <puntosAnonimos>
+            <punto>
+                <coordenadas>
+                    <longitud unidad="grados">-3.604000</longitud>
+                    <latitud unidad="grados">37.153000</latitud>
+                    <altitud unidad="m">665</altitud>
+                </coordenadas>
+                <distancia unidad="km">0</distancia>
+            </punto>
+
+            <punto nombre="Armilla">
+                <coordenadas>
+                    <longitud unidad="grados">-3.626000</longitud>
+                    <latitud unidad="grados">37.140000</latitud>
+                    <altitud unidad="m">660</altitud>
+                </coordenadas>
+                <distancia unidad="km">1.8</distancia>
+            </punto>
+
+            <punto nombre="La Zubia">
+                <coordenadas>
+                    <longitud unidad="grados">-3.585000</longitud>
+                    <latitud unidad="grados">37.120000</latitud>
+                    <altitud unidad="m">750</altitud>
+                </coordenadas>
+                <distancia unidad="km">18</distancia>
+            </punto>
+
+            <punto nombre="Gójar">
+                <coordenadas>
+                    <longitud unidad="grados">-3.607000</longitud>
+                    <latitud unidad="grados">37.103000</latitud>
+                    <altitud unidad="m">746</altitud>
+                </coordenadas>
+                <distancia unidad="km">24.7</distancia>
+            </punto>
+
+            <punto nombre="Otura">
+                <coordenadas>
+                    <longitud unidad="grados">-3.632000</longitud>
+                    <latitud unidad="grados">37.089000</latitud>
+                    <altitud unidad="m">793</altitud>
+                </coordenadas>
+                <distancia unidad="km">30.8</distancia>
+            </punto>
+
+            <punto nombre="Cúllar Vega">
+                <coordenadas>
+                    <longitud unidad="grados">-3.670000</longitud>
+                    <latitud unidad="grados">37.154000</latitud>
+                    <altitud unidad="m">644</altitud>
+                </coordenadas>
+                <distancia unidad="km">45</distancia>
+            </punto>
+
+            <punto nombre="Santa Fe">
+                <coordenadas>
+                    <longitud unidad="grados">-3.718000</longitud>
+                    <latitud unidad="grados">37.188000</latitud>
+                    <altitud unidad="m">585</altitud>
+                </coordenadas>
+                <distancia unidad="km">51.5</distancia>
+            </punto>
+
+        </puntosAnonimos>
+
+    </hitos>
+     <clasificacionEtapa>
+        <corredor posicion="1">
+            <nombre>Tobias Johannessen</nombre>
+            <equipoC>Uno-X Mobility</equipoC>
+            <tiempo>02:54:08</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </corredor>
+
+        <corredor posicion="2">
+            <nombre>Alessandro Romele</nombre>
+            <equipoC>XDS Astana Team</equipoC>
+            <tiempo>02:54:08</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </corredor>
+
+        <corredor posicion="3">
+            <nombre>Ramses Debruyne</nombre>
+            <equipoC>Alpecin-Premier Tech</equipoC>
+            <tiempo>02:54:08</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </corredor>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <corredor posicion="1">
+            <nombre>Enric Mas</nombre>
+            <equipoC>Movistar Team</equipoC>
+            <tiempo>73:52:55</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </corredor>
+
+        <corredor posicion="2">
+            <nombre>Primoz Roglic</nombre>
+            <equipoC>Red Bull - Bora - Hansgrohe</equipoC>
+            <tiempo>73:55:10</tiempo>
+            <diferencia>00:02:15</diferencia>
+        </corredor>
+
+        <corredor posicion="3">
+            <nombre>Felix Gall</nombre>
+            <equipoC>Decathlon CMA CGM Team</equipoC>
+            <tiempo>73:55:39</tiempo>
+            <diferencia>00:02:44</diferencia>
+        </corredor>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipo posicion="1">
+            <nombre>Decathlon CMA CGM Team</nombre>
+            <tiempo>222:25:14</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </equipo>
+
+        <equipo posicion="2">
+            <nombre>XDS Astana Team</nombre>
+            <tiempo>222:03:14</tiempo>
+            <diferencia>00:38:00</diferencia>
+        </equipo>
+
+        <equipo posicion="3">
+            <nombre>Bahrain Victorious</nombre>
+            <tiempo>223:20:00</tiempo>
+            <diferencia>00:54:46</diferencia>
+        </equipo>
+    </clasificacionEquipos>
+
+    
+</etapa>
